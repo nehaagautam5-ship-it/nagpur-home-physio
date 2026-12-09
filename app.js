@@ -9,9 +9,9 @@
 
   // Central configuration — Neha replaces  values before deployment
   var SITE_CONFIG = {
-    whatsappDisplay: "+91 9922439971",
+    whatsappDisplay: "+91 9834577948",
     // Replace empty string with verified 12-digit number e.g. "9198XXXXXXXX" when confirmed
-    whatsappDigits: "919922439971",
+    whatsappDigits: "919834577948",
     emailDisplay: "nehaagautam5@gmail.com",
     pricing: {
       statusLabel: "Synced 2026-12-09 (01_INCOME_MODEL.md)",
@@ -121,7 +121,7 @@
       factEthicsTitle: "Transparent & Ethical Care",
       factEthicsText: "Clear assessment, honest goal-setting, zero fake reviews, and zero exaggerated cure claims.",
       factContactTitle: "Confirmed Direct Line",
-      factContactText: "WhatsApp & Calls: +91 9922439971",
+      factContactText: "WhatsApp & Calls: +91 9834577948",
 
       bookTitle: "Request a Home Visit Slot",
       bookSubtitle: "Pre-fill your Nagpur area & concern to generate your WhatsApp booking request.",
@@ -129,7 +129,7 @@
       labelCondition: "Primary Care Need",
       labelSlot: "Preferred Visit Window (7:00 AM – 2:00 PM)",
       previewHeading: "Ready-to-send WhatsApp message preview:",
-      bookSubmitBtn: "Book via WhatsApp (+91 9922439971)",
+      bookSubmitBtn: "Book via WhatsApp (+91 9834577948)",
       bookSafetyNote: "Confirmations are handled directly by Neha Gautam, BPT. Emergency medical symptoms require urgent hospital care (call 108).",
 
       credsEyebrow: "Qualifications, Clinical Practice & BPT Internship",
@@ -272,7 +272,7 @@
       mobileBookBtn: "WhatsApp Book",
       mobileNriBtn: "NRI Parents",
       modalTitle: "Confirm & Copy WhatsApp Booking Request",
-      modalAlert: "WhatsApp direct booking ready for +91 9922439971.",
+      modalAlert: "WhatsApp direct booking ready for +91 9834577948.",
       modalCopyBtn: "Copy Message",
       modalCopiedBtn: "Copied to Clipboard!",
       modalCloseBtn: "Close"
@@ -307,7 +307,7 @@
       factEthicsTitle: "ईमानदार व पारदर्शी देखभाल",
       factEthicsText: "स्पष्ट जांच, व्यावहारिक लक्ष्य, कोई नकली रिव्यू नहीं और 'गारंटीड इलाज' जैसे भ्रामक दावे नहीं।",
       factContactTitle: "पुष्ट संपर्क नंबर",
-      factContactText: "WhatsApp और कॉल: +91 9922439971",
+      factContactText: "WhatsApp और कॉल: +91 9834577948",
 
       bookTitle: "होम विजिट स्लॉट का अनुरोध करें",
       bookSubtitle: "अपना नागपुर इलाका और समस्या चुनें—आपका WhatsApp संदेश अपने आप तैयार हो जाएगा।",
@@ -315,7 +315,7 @@
       labelCondition: "मुख्य समस्या / आवश्यकता",
       labelSlot: "पसंदीदा समय (सुबह 7:00 – दोपहर 2:00)",
       previewHeading: "भेजने के लिए तैयार WhatsApp संदेश:",
-      bookSubmitBtn: "WhatsApp पर बुक करें (+91 9922439971)",
+      bookSubmitBtn: "WhatsApp पर बुक करें (+91 9834577948)",
       bookSafetyNote: "सभी बुकिंग सीधे नेहा गौतम, BPT द्वारा कन्फर्म की जाती हैं। आपातकालीन मेडिकल लक्षणों के लिए तुरंत 108 पर कॉल करें या नजदीकी अस्पताल जाएँ।",
 
       credsEyebrow: "शैक्षणिक योग्यता, क्लिनिकल अनुभव एवं BPT इंटर्नशिप",
@@ -458,7 +458,7 @@
       mobileBookBtn: "WhatsApp बुकिंग",
       mobileNriBtn: "NRI केयर",
       modalTitle: "WhatsApp बुकिंग संदेश जांचें और कॉपी करें",
-      modalAlert: "फ़ोन नंबर प्लेसहोल्डर सक्रिय है: +91 9922439971। site/app.js में सही नंबर डालने पर यह बटन सीधे WhatsApp खोलेगा।",
+      modalAlert: "फ़ोन नंबर प्लेसहोल्डर सक्रिय है: +91 9834577948। site/app.js में सही नंबर डालने पर यह बटन सीधे WhatsApp खोलेगा।",
       modalCopyBtn: "संदेश कॉपी करें",
       modalCopiedBtn: "कॉपी हो गया!",
       modalCloseBtn: "बंद करें"
@@ -493,7 +493,7 @@
       factEthicsTitle: "प्रामाणिक आणि पारदर्शक उपचार",
       factEthicsText: "स्पष्ट तपासणी, वास्तववादी ध्येये, कोणतेही खोटे रिव्ह्यू नाहीत आणि 'खात्रीशीर बरे होण्याचा' दावा नाही.",
       factContactTitle: "थेट संपर्क क्रमांक",
-      factContactText: "WhatsApp व कॉल: +91 9922439971",
+      factContactText: "WhatsApp व कॉल: +91 9834577948",
 
       bookTitle: "होम व्हिजिटची वेळ मागवा",
       bookSubtitle: "तुमचा नागपूर भाग आणि तक्रार निवडा—WhatsApp संदेश आपोआप तयार होईल.",
@@ -501,7 +501,7 @@
       labelCondition: "मुख्य गरज / त्रास",
       labelSlot: "सोयीची वेळ (सकाळी 7:00 – दुपारी 2:00)",
       previewHeading: "पाठवण्यासाठी तयार WhatsApp संदेश:",
-      bookSubmitBtn: "WhatsApp वर बुक करा (+91 9922439971)",
+      bookSubmitBtn: "WhatsApp वर बुक करा (+91 9834577948)",
       bookSafetyNote: "सर्व अपॉइंटमेंट थेट नेहा गौतम, BPT यांच्याकडून निश्चित केल्या जातात. तातडीच्या वैद्यकीय लक्षणांसाठी ताबडतोब 108 वर संपर्क साधा.",
 
       credsEyebrow: "शैक्षणिक पात्रता, क्लिनिकल अनुभव व BPT इंटर्नशिप",
@@ -644,7 +644,7 @@
       mobileBookBtn: "WhatsApp बुकिंग",
       mobileNriBtn: "NRI सेवा",
       modalTitle: "WhatsApp बुकिंग संदेश तपासा व कॉपी करा",
-      modalAlert: "फोन नंबर प्लेसहोल्डर सक्रिय आहे: +91 9922439971. site/app.js मध्ये खरा नंबर टाकल्यानंतर हे बटण थेट WhatsApp उघडेल.",
+      modalAlert: "फोन नंबर प्लेसहोल्डर सक्रिय आहे: +91 9834577948. site/app.js मध्ये खरा नंबर टाकल्यानंतर हे बटण थेट WhatsApp उघडेल.",
       modalCopyBtn: "संदेश कॉपी करा",
       modalCopiedBtn: "कॉपी झाले!",
       modalCloseBtn: "बंद करा"
