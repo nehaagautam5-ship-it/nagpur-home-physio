@@ -35,31 +35,31 @@
       {
         id: "post_surgical",
         label: "Post-Surgical Rehab (TKR / THR / ACL / Spine)",
-        planTitle: "10-Session Recovery Pack — ₹8,500",
-        planDesc: "Recommended for consistent early joint motion, gait progression, and ₹850/visit value after hospital discharge."
+        planTitle: "10-Session Recovery Pack — ₹5,000",
+        planDesc: "Recommended for consistent early joint motion, gait progression, and ₹500/visit value after hospital discharge."
       },
       {
         id: "stroke_neuro",
         label: "Stroke & Neurological Rehabilitation",
-        planTitle: "10-Session Pack (₹8,500) or Monthly 12-Visit Plan (₹9,600)",
+        planTitle: "10-Session Pack (₹5,000) or Monthly 12-Visit Plan (₹6,000)",
         planDesc: "Structured 3x–5x weekly sessions focusing on bed mobility, sit-to-stand balance, walking confidence, and caregiver guidance."
       },
       {
         id: "elderly_balance",
         label: "Elderly Balance & Fall Prevention",
-        planTitle: "Monthly Senior Mobility Plan (12 Visits) — ₹9,600/mo",
-        planDesc: "3x weekly morning visits (₹800/visit) to strengthen legs, check home fall hazards, and keep seniors steadily active."
+        planTitle: "Monthly Senior Mobility Plan (12 Visits) — ₹6,000/mo",
+        planDesc: "3x weekly morning visits (₹500/visit) to strengthen legs, check home fall hazards, and keep seniors steadily active."
       },
       {
         id: "neck_back",
         label: "Neck, Back & Non-Surgical Spine Pain",
-        planTitle: "Initial Home Assessment & Treatment — ₹1,000",
+        planTitle: "Initial Home Assessment & Treatment — ₹550",
         planDesc: "45–50 min 1-on-1 evaluation, targeted manual therapy, and customized daily home exercise plan."
       },
       {
         id: "cardiac_sports",
         label: "Post-Cardiac / Sports Injury Rehab (with doctor clearance)",
-        planTitle: "Initial Assessment (₹1,000) → 10-Session Pack (₹8,500)",
+        planTitle: "Initial Assessment (₹550) → 10-Session Pack (₹5,000)",
         planDesc: "Begins with doctor-cleared baseline pacing or joint stability testing, followed by progressive strength conditioning."
       }
     ],
@@ -67,31 +67,31 @@
       {
         id: "post_surgical",
         label: "ऑपरेशन के बाद रिहैब (TKR / THR / ACL / स्पाइन)",
-        planTitle: "10-सेशन रिकवरी पैक — ₹8,500",
-        planDesc: "अस्पताल से छुट्टी के बाद नियमित मोशन, चलने की ट्रेनिंग और ₹850/विजिट के संतुलित विकल्प के लिए उपयुक्त।"
+        planTitle: "10-सेशन रिकवरी पैक — ₹5,000",
+        planDesc: "अस्पताल से छुट्टी के बाद नियमित मोशन, चलने की ट्रेनिंग और ₹500/विजिट के संतुलित विकल्प के लिए उपयुक्त।"
       },
       {
         id: "stroke_neuro",
         label: "स्ट्रोक और न्यूरोलॉजिकल रिहैबिलिटेशन",
-        planTitle: "10-सेशन पैक (₹8,500) या मासिक 12-विजिट प्लान (₹9,600)",
+        planTitle: "10-सेशन पैक (₹5,000) या मासिक 12-विजिट प्लान (₹6,000)",
         planDesc: "संतुलन, बैठने-उठने, सुरक्षित चलने और परिवार केयरगिवर प्रशिक्षण के लिए सप्ताह में 3–5 व्यवस्थित सेशन।"
       },
       {
         id: "elderly_balance",
         label: "बुजुर्गों का संतुलन और गिरने से बचाव",
-        planTitle: "मासिक सीनियर मोबिलिटी प्लान (12 विजिट) — ₹9,600/माह",
-        planDesc: "सप्ताह में 3 सुबह के सेशन (₹800/विजिट)—पैरों की ताकत, वॉकर फिट और घर की सुरक्षा जांच के लिए।"
+        planTitle: "मासिक सीनियर मोबिलिटी प्लान (12 विजिट) — ₹6,000/माह",
+        planDesc: "सप्ताह में 3 सुबह के सेशन (₹500/विजिट)—पैरों की ताकत, वॉकर फिट और घर की सुरक्षा जांच के लिए।"
       },
       {
         id: "neck_back",
         label: "गर्दन, कमर और नॉन-सर्जिकल स्पाइन दर्द",
-        planTitle: "होम असेसमेंट एवं ट्रीटमेंट सेशन — ₹1,000",
+        planTitle: "होम असेसमेंट एवं ट्रीटमेंट सेशन — ₹550",
         planDesc: "45–50 मिनट की विस्तृत जांच, लक्षित मैनुअल थेरेपी और सरल दैनिक होम एक्सरसाइज गाइड।"
       },
       {
         id: "cardiac_sports",
         label: "कार्डियक / स्पोर्ट्स चोट रिहैब (डॉक्टर की सलाह अनुसार)",
-        planTitle: "प्रारंभिक जांच (₹1,000) → 10-सेशन पैक (₹8,500)",
+        planTitle: "प्रारंभिक जांच (₹550) → 10-सेशन पैक (₹5,000)",
         planDesc: "डॉक्टर की मंजूरी के अनुसार सुरक्षित सहनशक्ति और क्रमिक स्ट्रेंथ कंडीशनिंग।"
       }
     ],
@@ -99,31 +99,31 @@
       {
         id: "post_surgical",
         label: "शस्त्रक्रियेनंतरची फिजिओथेरपी (TKR / THR / ACL / मणका)",
-        planTitle: "10-सेशन रिकव्हरी पॅक — ₹8,500",
-        planDesc: "हॉस्पिटल डिस्चार्जनंतर सांध्यांची हालचाल, चालण्याचा सराव आणि ₹850/भेट अशा नियोजित उपचारांसाठी योग्य."
+        planTitle: "10-सेशन रिकव्हरी पॅक — ₹5,000",
+        planDesc: "हॉस्पिटल डिस्चार्जनंतर सांध्यांची हालचाल, चालण्याचा सराव आणि ₹500/भेट अशा नियोजित उपचारांसाठी योग्य."
       },
       {
         id: "stroke_neuro",
         label: "स्ट्रोक व न्यूरोलॉजिकल पुनर्वसन",
-        planTitle: "10-सेशन पॅक (₹8,500) किंवा मासिक 12-भेट प्लॅन (₹9,600)",
+        planTitle: "10-सेशन पॅक (₹5,000) किंवा मासिक 12-भेट प्लॅन (₹6,000)",
         planDesc: "समतोल, बसणे-उभे राहणे, चालण्याची क्षमता आणि घरच्या काळजीवाहकांच्या प्रशिक्षणासाठी आठवड्यातून 3–5 सेशन."
       },
       {
         id: "elderly_balance",
         label: "ज्येष्ठांचा समतोल आणि पडण्यापासून संरक्षण",
-        planTitle: "मासिक सीनियर मोबिलिटी प्लॅन (12 भेटी) — ₹9,600/महिना",
-        planDesc: "आठवड्यातून 3 सकाळच्या भेटी (₹800/भेट)—पायांची ताकद, वॉकर तपासणी आणि घर सुरक्षिततेसाठी."
+        planTitle: "मासिक सीनियर मोबिलिटी प्लॅन (12 भेटी) — ₹6,000/महिना",
+        planDesc: "आठवड्यातून 3 सकाळच्या भेटी (₹500/भेट)—पायांची ताकद, वॉकर तपासणी आणि घर सुरक्षिततेसाठी."
       },
       {
         id: "neck_back",
         label: "मान, कंबर आणि शस्त्रक्रियेविना मणक्याचे दुखणे",
-        planTitle: "होम असेसमेंट आणि उपचार सेशन — ₹1,000",
+        planTitle: "होम असेसमेंट आणि उपचार सेशन — ₹550",
         planDesc: "45–50 मिनिटांची सविस्तर तपासणी, सौम्य मॅन्युअल थेरपी आणि रोजची सोपी व्यायाम योजना."
       },
       {
         id: "cardiac_sports",
         label: "हृदय शस्त्रक्रियेनंतर / क्रीडा दुखापत पुनर्वसन",
-        planTitle: "प्राथमिक तपासणी (₹1,000) → 10-सेशन पॅक (₹8,500)",
+        planTitle: "प्राथमिक तपासणी (₹550) → 10-सेशन पॅक (₹5,000)",
         planDesc: "डॉक्टरांच्या परवानगीनुसार सुरक्षित स्टॅमिना आणि टप्प्याटप्प्याने ताकद वाढवणारा सराव."
       }
     ]
@@ -227,7 +227,7 @@
       priceLead: "Clear, upfront INR pricing for 45–50 minute 1-on-1 home sessions in Nagpur—with zero extra machine fees or lock-in contracts.",
       p1Tag: "First Visit / Evaluation",
       p1Title: "Initial Assessment & Session",
-      p1Price: "₹1,000",
+      p1Price: "₹550",
       p1Sub: "Per 45–50 min home visit • Baseline evaluation & first therapy",
       p1Li1: "Detailed medical history, pain & mobility screening",
       p1Li2: "Initial hands-on manual therapy & guided movement",
@@ -236,8 +236,8 @@
 
       p2Tag: "Best Value • Post-Op & Stroke",
       p2Title: "10-Session Recovery Pack",
-      p2Price: "₹8,500",
-      p2Sub: "₹850 / visit (₹1,500 pack savings vs. single visits)",
+      p2Price: "₹5,000",
+      p2Sub: "₹500 / visit (₹500 pack savings vs. single visits)",
       p2Li1: "Consistent 7:00 AM – 2:00 PM morning slot priority",
       p2Li2: "Milestone reassessment at Visit 5 and Visit 10",
       p2Li3: "Caregiver safe lifting & transfer coaching included",
@@ -245,15 +245,15 @@
 
       p3Tag: "Senior Continuity • 3x Weekly",
       p3Title: "Local Monthly Senior Plan (12 Visits)",
-      p3Price: "₹9,600",
-      p3Sub: "₹800 / visit • Ongoing local Nagpur balance & strength",
+      p3Price: "₹6,000",
+      p3Sub: "₹500 / visit • Ongoing local Nagpur balance & strength",
       p3Li1: "Scheduled 3x weekly morning home visits",
       p3Li2: "Alignment with your Nagpur doctor's review notes",
       p3Li3: "Option to upgrade to NRI Care for overseas family reporting",
       p3Btn: "Enquire Monthly Plan",
 
       nriBannerTitle: "Coordinating Care for Parents in Nagpur from Abroad?",
-      nriBannerText: "Explore our dedicated NRI Parents Care plans (₹14,000 / $155 for 12 visits; ₹22,500 / $250 for 20 visits) featuring 7 AM–2 PM Nagpur home care, consent-based weekly WhatsApp progress updates, and post-2 PM IST family calls.",
+      nriBannerText: "Explore our dedicated NRI Parents Care plans (₹9,600 / $105 for 12 visits; ₹15,000 / $165 for 20 visits) featuring 7 AM–2 PM Nagpur home care, consent-based weekly WhatsApp progress updates, and post-2 PM IST family calls.",
       nriBannerBtn: "Explore NRI Parents Care →",
 
       areasEyebrow: "Nagpur Service Coverage",
@@ -410,7 +410,7 @@
       priceLead: "नागपुर में 45–50 मिनट के 1-ऑन-1 होम सेशन के लिए स्पष्ट INR शुल्क—कोई अतिरिक्त मशीन चार्ज नहीं।",
       p1Tag: "पहली विजिट / मूल्यांकन",
       p1Title: "प्रारंभिक जांच और ट्रीटमेंट",
-      p1Price: "₹1,000",
+      p1Price: "₹550",
       p1Sub: "प्रति 45–50 मिनट होम विजिट • बेसलाइन जांच व पहला उपचार",
       p1Li1: "विस्तृत मेडिकल इतिहास, दर्द और मूवमेंट जांच",
       p1Li2: "पहले ही दिन सुरक्षित मैनुअल थेरेपी व गति अभ्यास",
@@ -419,8 +419,8 @@
 
       p2Tag: "सर्जरी व स्ट्रोक के लिए सर्वश्रेष्ठ",
       p2Title: "10-सेशन रिकवरी पैक",
-      p2Price: "₹8,500",
-      p2Sub: "₹850 / विजिट (सिंगल विजिट की तुलना में ₹1,500 बचत)",
+      p2Price: "₹5,000",
+      p2Sub: "₹500 / विजिट (सिंगल विजिट की तुलना में ₹500 बचत)",
       p2Li1: "सुबह 7:00 – दोपहर 2:00 स्लॉट में नियमित प्राथमिकता",
       p2Li2: "5वें और 10वें सेशन पर प्रगति का पुनर्मूल्यांकन",
       p2Li3: "केयरगिवर को सुरक्षित संभालने का प्रशिक्षण शामिल",
@@ -428,15 +428,15 @@
 
       p3Tag: "वरिष्ठ देखभाल • सप्ताह में 3 दिन",
       p3Title: "लोकल मासिक सीनियर प्लान (12 विजिट)",
-      p3Price: "₹9,600",
-      p3Sub: "₹800 / विजिट • नागपुर में नियमित संतुलन व ताकत",
+      p3Price: "₹6,000",
+      p3Sub: "₹500 / विजिट • नागपुर में नियमित संतुलन व ताकत",
       p3Li1: "सप्ताह में 3 दिन निर्धारित सुबह के होम विजिट",
       p3Li2: "आपके नागपुर डॉक्टर की सलाह के साथ समन्वय",
       p3Li3: "विदेश से साप्ताहिक रिपोर्ट हेतु NRI प्लान का विकल्प",
       p3Btn: "मासिक प्लान जानें",
 
       nriBannerTitle: "विदेश से नागपुर में अपने माता-पिता की देखभाल व्यवस्थित कर रहे हैं?",
-      nriBannerText: "हमारा विशेष NRI Parents Care प्लान देखें (12 विजिट: ₹14,000 / $155; 20 विजिट: ₹22,500 / $250) — सुबह 7–2 बजे नागपुर विजिट, सहमति-आधारित साप्ताहिक WhatsApp रिपोर्ट और 2 PM के बाद लाइव परिवार कॉल सहित।",
+      nriBannerText: "हमारा विशेष NRI Parents Care प्लान देखें (12 विजिट: ₹9,600 / $105; 20 विजिट: ₹15,000 / $165) — सुबह 7–2 बजे नागपुर विजिट, सहमति-आधारित साप्ताहिक WhatsApp रिपोर्ट और 2 PM के बाद लाइव परिवार कॉल सहित।",
       nriBannerBtn: "NRI Parents Care देखें →",
 
       areasEyebrow: "नागपुर सेवा क्षेत्र",
@@ -593,7 +593,7 @@
       priceLead: "नागपूरमधील 45–50 मिनिटांच्या 1-ऑन-1 होम सेशनसाठी स्पष्ट INR शुल्क—वेगळा मशीन चार्ज नाही.",
       p1Tag: "पहिली भेट / तपासणी",
       p1Title: "प्राथमिक तपासणी व उपचार",
-      p1Price: "₹1,000",
+      p1Price: "₹550",
       p1Sub: "प्रति 45–50 मिनिटे भेट • तपासणी आणि पहिली थेरपी",
       p1Li1: "सविस्तर वैद्यकीय इतिहास, दुखणे व हालचालीची तपासणी",
       p1Li2: "पहिल्या भेटीतच सुरक्षित मॅन्युअल थेरपी व सराव",
@@ -602,8 +602,8 @@
 
       p2Tag: "शस्त्रक्रिया व स्ट्रोकसाठी सर्वोत्तम",
       p2Title: "10-सेशन रिकव्हरी पॅक",
-      p2Price: "₹8,500",
-      p2Sub: "₹850 / भेट (सिंगल भेटीपेक्षा ₹1,500 बचत)",
+      p2Price: "₹5,000",
+      p2Sub: "₹500 / भेट (सिंगल भेटीपेक्षा ₹500 बचत)",
       p2Li1: "सकाळी 7:00 – दुपारी 2:00 मधील नियमित वेळेची नोंदणी",
       p2Li2: "5व्या आणि 10व्या सेशनला प्रगतीची पुन्हा तपासणी",
       p2Li3: "काळजीवाहक सुरक्षितता प्रशिक्षण समाविष्ट",
@@ -611,15 +611,15 @@
 
       p3Tag: "ज्येष्ठ काळजी • आठवड्यातून 3 दिवस",
       p3Title: "लोकल मासिक सीनियर प्लॅन (12 भेटी)",
-      p3Price: "₹9,600",
-      p3Sub: "₹800 / भेट • नागपूरमध्ये नियमित समतोल व ताकद",
+      p3Price: "₹6,000",
+      p3Sub: "₹500 / भेट • नागपूरमध्ये नियमित समतोल व ताकद",
       p3Li1: "आठवड्यातून 3 दिवस ठरलेल्या सकाळच्या होम व्हिजिट",
       p3Li2: "तुमच्या नागपूर डॉक्टरांच्या सल्ल्यानुसार समन्वय",
       p3Li3: "परदेशातून साप्ताहिक अहवालासाठी NRI प्लॅनचा पर्याय",
       p3Btn: "मासिक प्लॅन पहा",
 
       nriBannerTitle: "परदेशातून नागपूरमधील आई-वडिलांच्या काळजीचे नियोजन करताय?",
-      nriBannerText: "आमचा विशेष NRI Parents Care प्लॅन पहा (12 भेटी: ₹14,000 / $155; 20 भेटी: ₹22,500 / $250) — सकाळी 7–2 नागपूर होम केअर, संमती-आधारित साप्ताहिक WhatsApp अहवाल आणि दुपारी 2 नंतर कुटुंब कॉलसह.",
+      nriBannerText: "आमचा विशेष NRI Parents Care प्लॅन पहा (12 भेटी: ₹9,600 / $105; 20 भेटी: ₹15,000 / $165) — सकाळी 7–2 नागपूर होम केअर, संमती-आधारित साप्ताहिक WhatsApp अहवाल आणि दुपारी 2 नंतर कुटुंब कॉलसह.",
       nriBannerBtn: "NRI Parents Care पहा →",
 
       areasEyebrow: "नागपूर सेवा विभाग",
@@ -1001,7 +1001,7 @@
     function updateNriMessage() {
       var country = countryEl ? countryEl.value : "United States (EST / PST)";
       var area = areaEl ? areaEl.value : "Civil Lines";
-      var plan = planEl ? planEl.value : "Steady Mobility Plan (12 Visits/mo — ₹14,000 / $155)";
+      var plan = planEl ? planEl.value : "Steady Mobility Plan (12 Visits/mo — ₹9,600 / $105)";
       var msg =
         "Hello Neha, I am messaging from " + country + " regarding NRI Parents Care Home Physiotherapy in Nagpur.\n" +
         "• Parent's Nagpur Locality: " + area + "\n" +
